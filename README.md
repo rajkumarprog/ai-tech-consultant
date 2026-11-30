@@ -33,7 +33,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Copy `.env.example` to `.env` and add a Groq API key (free tier available at [console.groq.com](https://console.groq.com/)).
+Copy `.env.example` to `.env` (`cp .env.example .env`, or `copy .env.example .env` on Windows) and set `GROQ_API_KEY` (free tier available at [console.groq.com](https://console.groq.com/)). Keep `LLM_PROVIDER=groq`, because the code falls back to Anthropic when it is unset. To use Anthropic instead, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY`.
 
 **Run the tests** (no API key needed):
 
