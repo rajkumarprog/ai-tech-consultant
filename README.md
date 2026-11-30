@@ -6,6 +6,8 @@ Three connected Python prototypes that automate common customer-support and pre-
 2. **Inbox Agent** – classifies incoming emails, looks up answers through the Knowledge Brain API, drafts replies, and lets a human approve, edit or reject them in a Streamlit review UI.
 3. **Meeting to Scope** – turns meeting transcripts into structured requirements, effort estimates and a proposal, detects scope changes between meetings, and locks approved proposals with a content hash.
 
+**Live demo:** [Inbox Agent review UI](https://ai-tech-consultant-ckggiz77cndjpmmkped53z.streamlit.app/) runs on recorded pipeline results, so no API key is needed. Sending is simulated. The free host sleeps when idle, so the first load can take a minute.
+
 ## Screenshot
 
 Inbox Agent review UI: the classified email, the knowledge-base articles the draft was built from, and the editable draft with approve/reject controls.
